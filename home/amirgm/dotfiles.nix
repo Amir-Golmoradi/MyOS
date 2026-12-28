@@ -23,9 +23,6 @@
 ".config/fish/functions/vpn-status.fish".source =
   ./dotfiles/fish/functions/vpn-status.fish;
 
-".config/fish/functions/codex-update.fish".source =
-  ./dotfiles/fish/functions/codex-update.fish;
-
       # NixOS management functions
       ".config/fish/functions/nix-rebuild.fish".source =
         ./dotfiles/fish/functions/nix-rebuild.fish;
