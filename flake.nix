@@ -4,19 +4,16 @@
 
   inputs = {
     nixpkgs.url =
-      "https://channels.nixos.org/nixos-26.05/nixexprs.tar.zst";
+      "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
 
     # Separate package source for JetBrains Toolbox.
     nixpkgs-toolbox.url =
       "github:NixOS/nixpkgs/nixpkgs-unstable";
 
     home-manager = {
-      url =
-        "https://github.com/nix-community/home-manager/archive/release-26.05.tar.gz";
-
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
     flake-utils.url =
       "git+https://github.com/numtide/flake-utils?ref=main&shallow=1";
 
