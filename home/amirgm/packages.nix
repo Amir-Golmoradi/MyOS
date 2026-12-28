@@ -2,7 +2,7 @@
 
 {
   home.packages = with pkgs; [
-    jetbrains-toolbox
+    intellij-idea
     stow
-];
+  ];
 }

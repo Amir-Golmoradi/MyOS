@@ -79,7 +79,7 @@ bindsym $mod+t exec --no-startup-id v2ray
 bindsym $mod+f exec --no-startup-id firefox 
 
 # Super + I: IntelliJ IDEA
-bindsym $mod+i exec --no-startup-id /home/amirgm/.local/share/JetBrains/Toolbox/scripts/idea
+bindsym $mod+i exec --no-startup-id intellij-idea
 
 # Super + Z: Zed IDE
 bindsym #mod+z exec --no-startup-id zeditor
