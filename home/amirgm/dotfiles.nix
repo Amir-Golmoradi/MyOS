@@ -14,6 +14,13 @@
       ".config/fish/functions/lv.fish".source =
         ./dotfiles/fish/functions/lv.fish;
 
+      ".config/fish/functions/zed-update.fish".text = ''
+        function zed-update --description 'Update Zed in the user Nix profile'
+            command flock "$HOME/.local/state/nix/editor-profile.lock" \
+                nix profile upgrade --refresh zed-editor
+        end
+      '';
+
 ".config/fish/functions/vpn-on.fish".source =
   ./dotfiles/fish/functions/vpn-on.fish;
 
