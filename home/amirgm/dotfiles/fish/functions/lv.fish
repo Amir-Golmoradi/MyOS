@@ -1,3 +1,3 @@
-function lv --description 'Launch the isolated LazyVim development environment'
-    env NVIM_APPNAME=lazyvim KOTLIN_LSP_DIR=$HOME/.local/opt/lv-kotlin-lsp/current nvim $argv
+function lv --description 'LazyVim for C, C++, Rust and Zig'
+    command "$HOME/.local/bin/lv-systems" $argv
 end

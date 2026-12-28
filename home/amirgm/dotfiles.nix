@@ -1,9 +1,19 @@
 
-{ lib, ... }:
+{ lib, pkgs, ... }:
 
 {
   home.file =
     {
+      # Install the prebuilt launcher and font with the user's dotfiles.
+      ".local/bin/lv-systems".source =
+        "${(import ../../devshells/systems.nix { inherit pkgs; }).app}/bin/lv-systems";
+
+      ".local/share/fonts/lv-hack".source =
+        "${pkgs.nerd-fonts.hack}/share/fonts/truetype/NerdFonts/Hack";
+
+      ".config/fish/functions/lv-env.fish".source =
+        ./dotfiles/fish/functions/lv-env.fish;
+
       # Fish
       ".config/fish/config.fish".source =
         ./dotfiles/fish/config.fish;
