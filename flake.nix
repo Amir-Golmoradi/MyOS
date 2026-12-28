@@ -108,8 +108,10 @@
           ];
         };
 
-      # Development environments.
+      packages.${system}.lv-systems = (import ./devshells/systems.nix { inherit pkgs; }).app;
+
       devShells.${system} = {
+        systems = (import ./devshells/systems.nix { inherit pkgs; }).shell;
         java-kotlin =
           import ./devshells/java-kotlin.nix {
             inherit pkgs;
