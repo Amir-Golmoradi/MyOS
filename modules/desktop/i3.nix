@@ -10,13 +10,13 @@
   environment.systemPackages = with pkgs; [
     dmenu polybar dunst picom feh i3lock xss-lock
     xbindkeys xcape xdotool maim wmctrl
-    xorg.xrandr xorg.xinput xorg.xev xorg.xset xorg.xsetroot
+    xrandr xinput xev xset xsetroot
     lxappearance xsettingsd brightnessctl
     playerctl pamixer pavucontrol
     xclip xdg-utils papirus-icon-theme
     # Required by the *uploaded* Arch i3 autostart and theme scripts.
     dex udiskie networkmanagerapplet libnotify
-    xorg.xrdb pulseaudio psmisc
+    xrdb pulseaudio psmisc
     # Runtime for uploaded Bash/GTK theme scripts, not Python dev tooling.
     bash python3
     adw-gtk3
