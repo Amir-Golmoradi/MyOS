@@ -22,6 +22,7 @@
   ];
 
   networking.hostName = "asus-tuf";
+  programs.nano.enable = false;
   # CHANGE if required: do not assume current travel location is your permanent timezone.
   time.timeZone = "Asia/Tehran";
   i18n.defaultLocale = "en_US.UTF-8";
